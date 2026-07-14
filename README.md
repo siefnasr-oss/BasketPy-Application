@@ -44,7 +44,3 @@ Built as a learning project to practice core Python fundamentals: dictionaries, 
 ## Author
 
 Built by Sief Nasr.
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
